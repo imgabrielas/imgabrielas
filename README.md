@@ -91,7 +91,6 @@ from a student who loves to explore.
   - [RNN Weather Prediction](https://github.com/imgabrielas/Grey_Matter_Multiplication/tree/main/RNN)
   - [Italian GP Winner Prediction](https://github.com/imgabrielas/F1-Enthusiast)<br>
   - [Signal Processing Spoken Digit Recognition](https://github.com/imgabrielas/Grey_Matter_Multiplication/tree/main/Spoken%20Digit%20Recognition)<br>
-<sub>Ongoing...</sub>
 
 </details>
 
@@ -102,6 +101,7 @@ from a student who loves to explore.
 
 - [GenAI LAB](https://github.com/imgabrielas/GenAI-Lab)
   - [Gemini Terminal](https://github.com/imgabrielas/GenAI-Lab/tree/main/Gemini-Terminal)
+  - [Ekonomek](https://github.com/imgabrielas/GenAI-Lab/blob/main/Ekonomek)
 
 </details>
 
