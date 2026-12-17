@@ -21,6 +21,8 @@
   - [Big O My God](https://github.com/imgabrielas/Big-O-My-God)
 - Juggling 3 independent research projects at university
 - & some fun MLE projects
+- Sephora & Amazon sentiment analysis redo
+- Bitcoin corr analysis with gold
 
 
 </td>
