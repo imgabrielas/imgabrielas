@@ -23,6 +23,7 @@
 - & some fun MLE projects
 - Sephora & Amazon sentiment analysis redo
 - Bitcoin corr analysis with gold
+- Students Dropout and Academic Success
 
 
 </td>
