@@ -24,6 +24,7 @@
 - Sephora & Amazon sentiment analysis redo
 - Bitcoin corr analysis with gold
 - Students Dropout and Academic Success
+- NEED 4 PROPER PROJECT LIST ;p
 
 
 </td>
