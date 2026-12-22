@@ -163,7 +163,11 @@ from a student who loves to explore.
 - [Legally Blonde ESP32](https://github.com/imgabrielas/Legally-Blonde-ESP32)
 </details>
 
+<details>
+<summary><img src="archive_version_1/icons/question.svg" height="30"> <b>Ideas</b></summary>
 
+- [Ideas File](https://github.com/imgabrielas/imgabrielas/blob/main/ideas/ideas.md)
+</details>
 
 
 </td>
