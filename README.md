@@ -17,14 +17,11 @@
 ####  I'm working on:
 
 [//]: # (- Update soon, need to pick one of the $10^n$ ideas)
-- Laying some proper SWE groundwork, which mostly means facing my traumatic relationship with data structures and algorithms ;o
-  - [Big O My God](https://github.com/imgabrielas/Big-O-My-God)
 - Juggling 3 independent research projects at university
 - & some fun MLE projects
-- Sephora & Amazon sentiment analysis redo
-- Bitcoin corr analysis with gold
-- Students Dropout and Academic Success
-- NEED 4 PROPER PROJECT LIST ;p
+- Laying some proper SWE groundwork, which mostly means facing my traumatic relationship with data structures and algorithms ;o
+  - [Big O My God](https://github.com/imgabrielas/Big-O-My-God)
+
 
 
 </td>
