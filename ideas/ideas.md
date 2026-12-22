@@ -32,3 +32,8 @@
 - students dropout and academic success
 - bitcoin correlation with gold (ongoing)
 - NLP sephora amazon
+
+## Sources
+- [AI and Data Scientist Roadmap](https://roadmap.sh/ai-data-scientist?fl=1)
+- Datacamp
+- Kaggle
