@@ -45,3 +45,4 @@
 - [AI and Data Scientist Roadmap](https://roadmap.sh/ai-data-scientist?fl=1)
 - DataCamp
 - Kaggle
+- Existing projects, redo using different tools eg. pytoch --> tensorflow
