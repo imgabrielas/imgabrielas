@@ -15,7 +15,6 @@ Usage:
 """
 
 import argparse
-from datetime import datetime
 from pathlib import Path
 
 import matplotlib.dates as mdates
@@ -64,15 +63,13 @@ def level_for(n: int) -> int:
 # Data loading
 # --------------------------------------------------------------------------
 
-def load_data(csv_path: str, year: int) -> pd.DataFrame:
+def load_data(csv_path: str) -> pd.DataFrame:
     df = pd.read_csv(csv_path, sep=";")
     df["num_contributions"] = pd.to_numeric(df["num_contributions"], errors="coerce")
     df = df.dropna(subset=["num_contributions"]).copy()
     df["num_contributions"] = df["num_contributions"].astype(int)
 
-    df["date"] = pd.to_datetime(
-        df["date"] + f"-{year}", format="%d-%b-%Y"
-    )
+    df["date"] = pd.to_datetime(df["date"], format="%d-%b-%Y")
     df = df.sort_values("date").reset_index(drop=True)
     return df
 
@@ -187,10 +184,9 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--csv", default=str(SCRIPT_DIR / "contributions.csv"), help="Path to the contributions CSV file")
     parser.add_argument("--out", default=str(SCRIPT_DIR / "contribution_graph.png"), help="Path to write the output PNG")
-    parser.add_argument("--year", type=int, default=datetime.now().year, help="Year to assume for dates in the CSV")
     args = parser.parse_args()
 
-    df = load_data(args.csv, args.year)
+    df = load_data(args.csv)
     make_plot(df, args.out)
     print(f"Wrote {args.out} ({len(df)} days plotted)")
 
