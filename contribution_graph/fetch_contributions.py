@@ -1,7 +1,9 @@
 """Add new days from GitHub to contributions.csv (standard library only).
 
-Days already in the CSV are kept. Only the last logged day is refreshed, in case
-it was logged before the day was over. Today is skipped until it is complete.
+Each run also rechecks the last two weeks, because merged PRs add contributions
+to past days. Counts that went up on GitHub are updated. If GitHub shows fewer
+than the CSV, the CSV value is kept and a warning is printed.
+Today is skipped until it is complete.
 """
 import csv
 import json
@@ -14,6 +16,7 @@ USERNAME = os.environ.get("GH_USERNAME", "imgabrielas")
 TOKEN = os.environ.get("GH_TOKEN", "")
 CSV_PATH = Path(__file__).resolve().parent / "contributions.csv"
 FIRST_YEAR = 2026  # year of the first row, for old rows written without a year
+RECHECK_DAYS = 14
 
 QUERY = """
 query($login: String!, $from: DateTime!, $to: DateTime!) {
@@ -71,13 +74,21 @@ def main():
     if not TOKEN:
         raise SystemExit("Set GH_TOKEN first.")
     days = read_csv()
-    last = max(days)
     yesterday = datetime.now(timezone.utc).date() - timedelta(days=1)
-    if last <= yesterday:
-        fetched = fetch_days(last, yesterday)
-        # never lower a count that was logged by hand
-        fetched[last] = max(days[last], fetched.get(last, 0))
-        days.update(fetched)
+    start = max(min(days), min(max(days), yesterday - timedelta(days=RECHECK_DAYS - 1)))
+    added = updated = lower = 0
+    for day, count in sorted(fetch_days(start, yesterday).items()):
+        if day not in days:
+            days[day] = count
+            added += 1
+        elif count > days[day]:
+            print(f"Updated {day:%d %b %Y}: {days[day]} -> {count}")
+            days[day] = count
+            updated += 1
+        elif count < days[day]:
+            print(f"::warning::{day:%d %b %Y}: CSV has {days[day]}, GitHub shows {count}. Kept the CSV value.")
+            lower += 1
+    print(f"Checked from {start:%d %b %Y}: {added} added, {updated} updated, {lower} lower on GitHub")
     write_csv(days)
     print(f"{CSV_PATH.name}: {len(days)} days, up to {max(days):%d %b %Y}")
 
