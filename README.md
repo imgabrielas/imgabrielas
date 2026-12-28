@@ -1,17 +1,17 @@
-<img src="archive_version_1/assets/banner4.PNG">
+<img src="visuals/assets/banner4.PNG">
 <table>
 <tr>
 <td width="45%" valign="top">
 
-## <img src="archive_version_1/icons/star.svg" height="30"> about me
+## <img src="visuals/icons/star.svg" height="30"> about me
 
-<img src="archive_version_1/icons/code.svg" height="30"> Ms ambitious, student blending fashion, IT, business and a thousand other hobbies<br>
+<img src="visuals/icons/code.svg" height="30"> Ms ambitious, student blending fashion, IT, business and a thousand other hobbies<br>
 
-<img src="archive_version_1/icons/game.svg" height="30"> love all things that spark curiosity<br>
+<img src="visuals/icons/game.svg" height="30"> love all things that spark curiosity<br>
 
-<img src="archive_version_1/icons/firework.svg" height="30"> I build projects that might look unrelated, but i call it creative output<br>
+<img src="visuals/icons/firework.svg" height="30"> I build projects that might look unrelated, but i call it creative output<br>
 
-<p align="center"><img src="archive_version_1/assets/qr.svg" height="200"></p>
+<p align="center"><img src="visuals/assets/qr.svg" height="200"></p>
 
 --- 
 ####  I'm working on:
@@ -28,14 +28,14 @@
 
 <td width="55%" valign="top">
 
-## <img src="archive_version_1/icons/folder.svg" height="30"> what you'll find here
+## <img src="visuals/icons/folder.svg" height="30"> what you'll find here
 
 a collection of projects, experiments & ideas
 from a student who loves to explore.
 
 
 <details>
-<summary><img src="archive_version_1/icons/magnifying-glass.svg" height="30"> <b>Data Analysis</b></summary>
+<summary><img src="visuals/icons/magnifying-glass.svg" height="30"> <b>Data Analysis</b></summary>
 <br>
 
 - [TeDe Learning by Teaching](https://github.com/imgabrielas/TeDe-Data-Analysis)
@@ -50,7 +50,7 @@ from a student who loves to explore.
 
 
 <details> 
-<summary><img src="archive_version_1/icons/ml.svg" height="30"> <b>Machine Learning</b></summary>
+<summary><img src="visuals/icons/ml.svg" height="30"> <b>Machine Learning</b></summary>
 <br> 
 
 - [How 2 Make ML](https://github.com/imgabrielas/How-To-Make-ML)<br>
@@ -82,7 +82,7 @@ from a student who loves to explore.
 </details>
 
 <details>
-<summary><img src="archive_version_1/icons/pytorch.svg" height="30"> <b>Deep Learning</b></summary>
+<summary><img src="visuals/icons/pytorch.svg" height="30"> <b>Deep Learning</b></summary>
 <br>
 
 
@@ -99,7 +99,7 @@ from a student who loves to explore.
 
 
 <details>
-<summary><img src="archive_version_1/icons/ai.svg" height="30"> <b>GenAI</b></summary>
+<summary><img src="visuals/icons/ai.svg" height="30"> <b>GenAI</b></summary>
 <br>
 
 - [GenAI LAB](https://github.com/imgabrielas/GenAI-Lab)
@@ -111,7 +111,7 @@ from a student who loves to explore.
 
 
 <details>
-<summary><img src="archive_version_1/icons/nlp.svg" height="30"> <b>NLP</b></summary>
+<summary><img src="visuals/icons/nlp.svg" height="30"> <b>NLP</b></summary>
 <br>
 
 - [Sephora Sentiment Analysis](https://github.com/imgabrielas/Sephora)<br>
@@ -122,7 +122,7 @@ from a student who loves to explore.
 
 
 <details>
-<summary><img src="archive_version_1/icons/random.svg" height="30"> <b>Unclassified TECH</b></summary>
+<summary><img src="visuals/icons/random.svg" height="30"> <b>Unclassified TECH</b></summary>
 <br>
 
 - [Rabbit Holes](https://github.com/imgabrielas/Rabbit-Holes)
@@ -133,7 +133,7 @@ from a student who loves to explore.
 
 
 <details>
-<summary><img src="archive_version_1/icons/face-id.svg" height="30"> <b>Computer Vision</b></summary>
+<summary><img src="visuals/icons/face-id.svg" height="30"> <b>Computer Vision</b></summary>
 <br>
 
 - [PyPhotobooth](https://github.com/imgabrielas/PyPhotobooth)
@@ -144,7 +144,7 @@ from a student who loves to explore.
 
 
 <details>
-<summary><img src="archive_version_1/icons/web.svg" height="30"> <b>Web Development</b></summary>
+<summary><img src="visuals/icons/web.svg" height="30"> <b>Web Development</b></summary>
 <br>
 
 - [Personal website](https://imgabrielas.com/)
@@ -153,7 +153,7 @@ from a student who loves to explore.
 
 
 <details>
-<summary><img src="archive_version_1/icons/idea.svg" height="30"> <b>Creative Projects</b></summary>
+<summary><img src="visuals/icons/idea.svg" height="30"> <b>Creative Projects</b></summary>
 <br>
 
 - [PyPlayground](https://github.com/imgabrielas/py-playground)
@@ -161,7 +161,7 @@ from a student who loves to explore.
 </details>
 
 <details>
-<summary><img src="archive_version_1/icons/question.svg" height="30"> <b>Ideas</b></summary>
+<summary><img src="visuals/icons/question.svg" height="30"> <b>Ideas</b></summary>
 
 - [Ideas File](https://github.com/imgabrielas/imgabrielas/blob/main/ideas/ideas.md)
 </details>
@@ -170,7 +170,7 @@ from a student who loves to explore.
 </td>
 </tr>
 </table>
-<img src="archive_version_1/assets/tech_stack_transparent.gif">
+<img src="visuals/assets/tech_stack_transparent.gif">
 <br>
 
 <img src="contribution_graph/contribution_graph.png">
