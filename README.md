@@ -21,6 +21,7 @@
 - & some fun MLE projects
 - Laying some proper SWE groundwork, which mostly means facing my traumatic relationship with data structures and algorithms ;o
   - [Big O My God](https://github.com/imgabrielas/Big-O-My-God)
+- github 2026 activity analysis
 
 
 
