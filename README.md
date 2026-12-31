@@ -48,6 +48,7 @@ from a student who loves to explore.
   - [Automated Data Analytics Pipeline](https://github.com/imgabrielas/In-data-we-trust/tree/main/Data%20Analytics%20Pipeline)
 - [Sephora Analysis](https://github.com/imgabrielas/Sephora)<br>
   <sub>End-to-end data analysis project on Sephora product & review data. Python descriptive and predictive analysis, Power BI report.</sub>
+- [GitHub Wrapped 2026](https://github.com/imgabrielas/GitHub-Wrapped)
 
 </details>
 
@@ -152,6 +153,7 @@ from a student who loves to explore.
 <br>
 
 - [Personal website](https://imgabrielas.com/)
+- [GitHub Wrapped 2026](https://imgabrielas.github.io/GitHub-Wrapped/github_wrapped_2026.html)
 </details>
 
 
